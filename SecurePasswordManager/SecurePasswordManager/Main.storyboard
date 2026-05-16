@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.Cocoa.Storyboard.XIB" version="3.0" toolsVersion="21507" targetRuntime="MacOSX.Cocoa" propertyAccessControl="none" useAutolayout="YES" initialViewController="B8D-0N-5wS">
+    <dependencies>
+        <deployment identifier="macosx"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.CocoaPlugin" version="21507"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Application-->
+        <scene sceneID="XQG-jC-i8n">
+            <objects>
+                <application id="hnu-4G-5fZ" sceneMemberID="viewController">
+                    <menu key="mainMenu" id="Y0u-8B-qxR">
+                        <items>
+                            <menuItem title="SecurePasswordManager" id="41c-v0-8dR">
+                                <menu key="submenu" id="8Qb-9u-lnY">
+                                    <items>
+                                        <menuItem title="About SecurePasswordManager" id="5Rc-Ig-0pX"/>
+                                        <menuItem isSeparatorItem="YES" id="kCx-OE-vgT"/>
+                                        <menuItem title="Preferences..." keyEquivalent="," id="WBO-7r-Ssi"/>
+                                        <menuItem isSeparatorItem="YES" id="faY-aW-l8u"/>
+                                        <menuItem title="Hide SecurePasswordManager" keyEquivalent="h" id="Olw-nP-bQN"/>
+                                        <menuItem title="Hide Others" keyEquivalent="h" id="Vjm-sy-7Ft" userKeyEquivalent="H"/>
+                                        <menuItem title="Show All" id="dTa-Nc-wQC"/>
+                                        <menuItem isSeparatorItem="YES" id="wUj-el-sMK"/>
+                                        <menuItem title="Quit SecurePasswordManager" keyEquivalent="q" id="IBu-3a-j9z"/>
+                                    </items>
+                                    <name key="name" id="8b7-bA-3aM"/>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="File" id="dON-Xf-8zH">
+                                <menu key="submenu" id="uPy-4a-mcY">
+                                    <items>
+                                        <menuItem title="New" keyEquivalent="n" id="IaA-9I-xsC"/>
+                                        <menuItem isSeparatorItem="YES" id="efn-kX-0rz"/>
+                                        <menuItem title="Close" keyEquivalent="w" id="Upx-BW-Dxp"/>
+                                    </items>
+                                    <name key="name" id="19b-YG-svI"/>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Edit" id="2fS-vU-nYv">
+                                <menu key="submenu" id="BWe-mc-4WS">
+                                    <items>
+                                        <menuItem title="Undo" keyEquivalent="z" id="IrG-oZ-l5D"/>
+                                        <menuItem title="Redo" keyEquivalent="Z" id="0aC-UH-VzD"/>
+                                        <menuItem isSeparatorItem="YES" id="hkg-PC-xN8"/>
+                                        <menuItem title="Cut" keyEquivalent="x" id="zSo-Vi-2tm"/>
+                                        <menuItem title="Copy" keyEquivalent="c" id="hUF-rX-N8w"/>
+                                        <menuItem title="Paste" keyEquivalent="v" id="Av8-HK-Ekz"/>
+                                        <menuItem title="Paste and Match Style" keyEquivalent="V" id="U8c-8o-sV5" userKeyEquivalent="V"/>
+                                        <menuItem title="Delete" id="JhK-s2-UwQ"/>
+                                        <menuItem title="Select All" keyEquivalent="a" id="abj-vH-tdO"/>
+                                    </items>
+                                    <name key="name" id="8f0-06-Mr4"/>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="View" id="vhX-bL-vdc">
+                                <menu key="submenu" id="RZu-fT-2lx">
+                                    <items>
+                                        <menuItem title="Enter Full Screen" keyEquivalent="f" id="NJx-fa-S0o" userKeyEquivalent="f"/>
+                                        <menuItem isSeparatorItem="YES" id="XbJ-jq-M9j"/>
+                                    </items>
+                                    <name key="name" id="Rru-eZ-3g5"/>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Window" id="VuB-WV-M0a">
+                                <menu key="submenu" id="n7N-Kw3-Jpc">
+                                    <items>
+                                        <menuItem title="Minimize" keyEquivalent="m" id="Ojb-85-rwI"/>
+                                        <menuItem title="Zoom" id="cxE-kH-7uJ"/>
+                                        <menuItem isSeparatorItem="YES" id="iSt-kV-O9X"/>
+                                        <menuItem title="Bring All to Front" id="URK-mS-6bs"/>
+                                    </items>
+                                    <name key="name" id="pgJ-U4-82I"/>
+                                </menu>
+                            </menuItem>
+                            <menuItem title="Help" id="owW-Lu-MGz">
+                                <menu key="submenu" id="RsW-eD-2rK">
+                                    <items>
+                                        <menuItem title="SecurePasswordManager Help" id="Jcj-8H-fcY"/>
+                                    </items>
+                                    <name key="name" id="Cfq-49-sRb"/>
+                                </menu>
+                            </menuItem>
+                        </items>
+                    </menu>
+                </application>
+                <customObject id="Voe-Tx-rLC" customClass="AppDelegate" customModule="SecurePasswordManager" customModuleProvider="target"/>
+            </objects>
+            <point key="canvasLocation" x="27" y="-252"/>
+        </scene>
+        <!--Window Controller - Secure Password Manager-->
+        <scene sceneID="R2V-B0-nIc">
+            <objects>
+                <windowController id="B8D-0N-5wS" sceneMemberID="viewController">
+                    <window key="window" title="Secure Password Manager" allowsToolTipsWhenApplicationIsInactive="NO" autorecalculatesKeyViewLoop="NO" releasedWhenClosed="NO" animationBehavior="default" id="IQv-IB-iLA">
+                        <windowStyleMask key="styleMask" titled="YES" closable="YES" miniaturizable="YES" resizable="YES"/>
+                        <rect key="contentRect" x="196" y="240" width="800" height="500"/>
+                        <rect key="screenRect" x="0.0" y="0.0" width="1920" height="1055"/>
+                        <value key="minSize" type="size" width="600" height="400"/>
+                    </window>
+                    <connections>
+                        <segue destination="XfG-lQ-9wD" kind="relationship" relationship="window.shadowedContentViewController" id="cq2-BP-rgK"/>
+                    </connections>
+                </windowController>
+                <customObject id="Voe-Tx-rLC" customClass="AppDelegate" customModule="SecurePasswordManager" customModuleProvider="target"/>
+            </objects>
+            <point key="canvasLocation" x="112" y="310"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="TQj-CX-BQa">
+            <objects>
+                <viewController id="XfG-lQ-9wD" customClass="ViewController" customModule="SecurePasswordManager" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" wantsLayer="YES" id="MlG-I0-K0f">
+                        <rect key="frame" x="0.0" y="0.0" width="800" height="500"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <subviews>
+                            <scrollView fixedFrame="YES" autohidesScrollers="YES" horizontalLineScroll="19" horizontalPageScroll="10" verticalLineScroll="19" verticalPageScroll="10" usesPredominantAxisScrolling="NO" translatesAutoresizingMaskIntoConstraints="NO" id="QcI-4a-abc">
+                                <rect key="frame" x="20" y="70" width="760" height="410"/>
+                                <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                <clipView key="contentView" id="wqR-9x-zZz">
+                                    <rect key="frame" x="1" y="1" width="758" height="408"/>
+                                    <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                                    <subviews>
+                                        <tableView verticalHuggingPriority="750" allowsExpansionToolTips="YES" columnAutoresizingStyle="lastColumnOnly" multipleSelection="NO" autosaveColumns="NO" rowHeight="19" rowSizeStyle="automatic" headerView="gXb-fN-iqQ" viewBased="YES" id="l7R-8Y-xyz">
+                                            <rect key="frame" x="0.0" y="0.0" width="758" height="384"/>
+                                            <autoresizingMask key="autoresizingMask"/>
+                                            <size key="intercellSpacing" width="3" height="2"/>
+                                            <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            <color key="gridColor" red="0.93333333333333335" green="0.93333333333333335" blue="0.93333333333333335" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                            <tableColumns>
+                                                <tableColumn identifier="TitleColumn" width="250" minWidth="40" maxWidth="1000" id="tC1-1a-col1">
+                                                    <tableHeaderCell key="headerCell" lineBreakMode="truncatingTail" borderStyle="border" alignment="left" title="标题">
+                                                        <font key="font" metaFont="system"/>
+                                                        <color key="textColor" name="headerTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="headerColor" catalog="System" colorSpace="catalog"/>
+                                                    </tableHeaderCell>
+                                                    <tableColumnResizingMask key="resizingMask" resizeWithTable="YES" userResizable="YES"/>
+                                                </tableColumn>
+                                                <tableColumn identifier="UsernameColumn" width="250" minWidth="40" maxWidth="1000" id="tC2-2a-col2">
+                                                    <tableHeaderCell key="headerCell" lineBreakMode="truncatingTail" borderStyle="border" alignment="left" title="用户名">
+                                                        <font key="font" metaFont="system"/>
+                                                        <color key="textColor" name="headerTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="headerColor" catalog="System" colorSpace="catalog"/>
+                                                    </tableHeaderCell>
+                                                    <tableColumnResizingMask key="resizingMask" resizeWithTable="YES" userResizable="YES"/>
+                                                </tableColumn>
+                                                <tableColumn identifier="PasswordColumn" width="250" minWidth="40" maxWidth="1000" id="tC3-3a-col3">
+                                                    <tableHeaderCell key="headerCell" lineBreakMode="truncatingTail" borderStyle="border" alignment="left" title="密码">
+                                                        <font key="font" metaFont="system"/>
+                                                        <color key="textColor" name="headerTextColor" catalog="System" colorSpace="catalog"/>
+                                                        <color key="backgroundColor" name="headerColor" catalog="System" colorSpace="catalog"/>
+                                                    </tableHeaderCell>
+                                                    <tableColumnResizingMask key="resizingMask" resizeWithTable="YES" userResizable="YES"/>
+                                                </tableColumn>
+                                            </tableColumns>
+                                        </tableView>
+                                    </subviews>
+                                    <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                </clipView>
+                                <scroller key="horizontalScroller" hidden="YES" wantsLayer="YES" verticalHuggingPriority="750" doubleValue="1" horizontal="YES" id="3xZ-9x-sc1">
+                                    <rect key="frame" x="1" y="387" width="758" height="16"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </scroller>
+                                <scroller key="verticalScroller" wantsLayer="YES" verticalHuggingPriority="750" doubleValue="1" horizontal="NO" id="4yZ-9y-sc2">
+                                    <rect key="frame" x="743" y="1" width="16" height="386"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </scroller>
+                                <tableHeaderView key="headerView" id="gXb-fN-iqQ">
+                                    <rect key="frame" x="0.0" y="0.0" width="758" height="22"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                </tableHeaderView>
+                            </scrollView>
+                            <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="btn-add">
+                                <rect key="frame" x="20" y="20" width="80" height="32"/>
+                                <buttonCell key="cell" type="push" title="添加" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="btn-cell-add">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <connections>
+                                    <action selector="addButtonClicked:" destination="XfG-lQ-9wD" id="conn-add"/>
+                                </connections>
+                            </button>
+                            <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="btn-edit">
+                                <rect key="frame" x="110" y="20" width="80" height="32"/>
+                                <buttonCell key="cell" type="push" title="编辑" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="btn-cell-edit">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <connections>
+                                    <action selector="editButtonClicked:" destination="XfG-lQ-9wD" id="conn-edit"/>
+                                </connections>
+                            </button>
+                            <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="btn-delete">
+                                <rect key="frame" x="200" y="20" width="80" height="32"/>
+                                <buttonCell key="cell" type="push" title="删除" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="btn-cell-delete">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <connections>
+                                    <action selector="deleteButtonClicked:" destination="XfG-lQ-9wD" id="conn-delete"/>
+                                </connections>
+                            </button>
+                            <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="btn-unlock">
+                                <rect key="frame" x="660" y="20" width="120" height="32"/>
+                                <buttonCell key="cell" type="push" title="解锁" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="btn-cell-unlock">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <connections>
+                                    <action selector="unlockButtonClicked:" destination="XfG-lQ-9wD" id="conn-unlock"/>
+                                </connections>
+                            </button>
+                            <textField horizontalHuggingPriority="251" verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="lbl-status">
+                                <rect key="frame" x="300" y="25" width="200" height="22"/>
+                                <textFieldCell key="cell" lineBreakMode="truncatingTail" sendsActionOnEndEditing="YES" title="已锁定" id="lbl-cell-status">
+                                    <font key="font" metaFont="system"/>
+                                    <color key="textColor" name="labelColor" catalog="System" colorSpace="catalog"/>
+                                    <color key="backgroundColor" name="controlColor" catalog="System" colorSpace="catalog"/>
+                                </textFieldCell>
+                            </textField>
+                            <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="btn-copy-user">
+                                <rect key="frame" x="300" y="20" width="120" height="32"/>
+                                <buttonCell key="cell" type="push" title="复制用户名" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="btn-cell-copy-user">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <connections>
+                                    <action selector="copyUsername:" destination="XfG-lQ-9wD" id="conn-copy-user"/>
+                                </connections>
+                            </button>
+                            <button verticalHuggingPriority="750" translatesAutoresizingMaskIntoConstraints="NO" id="btn-copy-pass">
+                                <rect key="frame" x="430" y="20" width="120" height="32"/>
+                                <buttonCell key="cell" type="push" title="复制密码" bezelStyle="rounded" alignment="center" borderStyle="border" imageScaling="proportionallyDown" inset="2" id="btn-cell-copy-pass">
+                                    <behavior key="behavior" pushIn="YES" lightByBackground="YES" lightByGray="YES"/>
+                                    <font key="font" metaFont="system"/>
+                                </buttonCell>
+                                <connections>
+                                    <action selector="copyPassword:" destination="XfG-lQ-9wD" id="conn-copy-pass"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <constraints>
+                            <constraint firstItem="QcI-4a-abc" firstAttribute="top" secondItem="MlG-I0-K0f" secondAttribute="top" constant="20" id="c1"/>
+                            <constraint firstItem="QcI-4a-abc" firstAttribute="leading" secondItem="MlG-I0-K0f" secondAttribute="leading" constant="20" id="c2"/>
+                            <constraint firstAttribute="MlG-I0-K0f" trailingAttribute="QcI-4a-abc" secondAttribute="trailing" constant="20" id="c3"/>
+                            <constraint firstItem="btn-add" firstAttribute="leading" secondItem="MlG-I0-K0f" secondAttribute="leading" constant="20" id="c4"/>
+                            <constraint firstItem="btn-add" firstAttribute="bottom" secondItem="MlG-I0-K0f" secondAttribute="bottom" constant="20" id="c5"/>
+                            <constraint firstItem="btn-edit" firstAttribute="leading" secondItem="btn-add" secondAttribute="trailing" constant="10" id="c6"/>
+                            <constraint firstItem="btn-edit" firstAttribute="bottom" secondItem="MlG-I0-K0f" secondAttribute="bottom" constant="20" id="c7"/>
+                            <constraint firstItem="btn-delete" firstAttribute="leading" secondItem="btn-edit" secondAttribute="trailing" constant="10" id="c8"/>
+                            <constraint firstItem="btn-delete" firstAttribute="bottom" secondItem="MlG-I0-K0f" secondAttribute="bottom" constant="20" id="c9"/>
+                            <constraint firstItem="btn-unlock" firstAttribute="trailing" secondItem="MlG-I0-K0f" secondAttribute="trailing" constant="20" id="c10"/>
+                            <constraint firstItem="btn-unlock" firstAttribute="bottom" secondItem="MlG-I0-K0f" secondAttribute="bottom" constant="20" id="c11"/>
+                            <constraint firstItem="lbl-status" firstAttribute="centerX" secondItem="MlG-I0-K0f" secondAttribute="centerX" id="c12"/>
+                            <constraint firstItem="lbl-status" firstAttribute="bottom" secondItem="MlG-I0-K0f" secondAttribute="bottom" constant="25" id="c13"/>
+                            <constraint firstAttribute="MlG-I0-K0f" bottomAttribute="QcI-4a-abc" secondAttribute="bottom" constant="70" id="c14"/>
+                            <constraint firstItem="btn-copy-user" firstAttribute="leading" secondItem="btn-delete" secondAttribute="trailing" constant="20" id="c15"/>
+                            <constraint firstItem="btn-copy-user" firstAttribute="bottom" secondItem="MlG-I0-K0f" secondAttribute="bottom" constant="20" id="c16"/>
+                            <constraint firstItem="btn-copy-pass" firstAttribute="leading" secondItem="btn-copy-user" secondAttribute="trailing" constant="10" id="c17"/>
+                            <constraint firstItem="btn-copy-pass" firstAttribute="bottom" secondItem="MlG-I0-K0f" secondAttribute="bottom" constant="20" id="c18"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="addButton" destination="btn-add" id="out-add"/>
+                        <outlet property="deleteButton" destination="btn-delete" id="out-delete"/>
+                        <outlet property="editButton" destination="btn-edit" id="out-edit"/>
+                        <outlet property="statusLabel" destination="lbl-status" id="out-status"/>
+                        <outlet property="tableView" destination="l7R-8Y-xyz" id="out-table"/>
+                        <outlet property="unlockButton" destination="btn-unlock" id="out-unlock"/>
+                    </connections>
+                </viewController>
+                <customObject id="Voe-Tx-rLC" customClass="AppDelegate" customModule="SecurePasswordManager" customModuleProvider="target"/>
+            </objects>
+            <point key="canvasLocation" x="982" y="310"/>
+        </scene>
+    </scenes>
+</document>
