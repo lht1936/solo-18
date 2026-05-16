@@ -2,16 +2,22 @@ import Cocoa
 import LocalAuthentication
 
 class ViewController: NSViewController {
-    
-    @IBOutlet weak var tableView: NSTableView!
-    @IBOutlet weak var addButton: NSButton!
-    @IBOutlet weak var editButton: NSButton!
-    @IBOutlet weak var deleteButton: NSButton!
-    @IBOutlet weak var unlockButton: NSButton!
-    @IBOutlet weak var statusLabel: NSTextField!
+
+    var tableView: NSTableView!
+    var addButton: NSButton!
+    var editButton: NSButton!
+    var deleteButton: NSButton!
+    var unlockButton: NSButton!
+    var statusLabel: NSTextField!
+    var copyUserButton: NSButton!
+    var copyPassButton: NSButton!
     
     private var passwords: [PasswordEntry] = []
     private var isUnlocked = false
+    
+    override func loadView() {
+        self.view = NSView(frame: NSRect(x: 0, y: 0, width: 800, height: 500))
+    }
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -19,9 +25,118 @@ class ViewController: NSViewController {
     }
     
     private func setupUI() {
+        let scrollView = NSScrollView(frame: NSRect(x: 20, y: 70, width: 760, height: 410))
+        scrollView.translatesAutoresizingMaskIntoConstraints = false
+        scrollView.hasVerticalScroller = true
+        scrollView.hasHorizontalScroller = true
+        scrollView.autoresizingMask = [.width, .height]
+        
+        tableView = NSTableView(frame: scrollView.bounds)
         tableView.delegate = self
         tableView.dataSource = self
         tableView.allowsMultipleSelection = false
+        tableView.allowsColumnResizing = true
+        
+        let col1 = NSTableColumn(identifier: NSUserInterfaceItemIdentifier(rawValue: "title"))
+        col1.title = "标题"
+        col1.width = 250
+        col1.minWidth = 40
+        col1.maxWidth = 1000
+        tableView.addTableColumn(col1)
+        
+        let col2 = NSTableColumn(identifier: NSUserInterfaceItemIdentifier(rawValue: "username"))
+        col2.title = "用户名"
+        col2.width = 250
+        col2.minWidth = 40
+        col2.maxWidth = 1000
+        tableView.addTableColumn(col2)
+        
+        let col3 = NSTableColumn(identifier: NSUserInterfaceItemIdentifier(rawValue: "password"))
+        col3.title = "密码"
+        col3.width = 250
+        col3.minWidth = 40
+        col3.maxWidth = 1000
+        tableView.addTableColumn(col3)
+        
+        scrollView.documentView = tableView
+        view.addSubview(scrollView)
+        
+        addButton = NSButton(frame: NSRect(x: 20, y: 20, width: 80, height: 32))
+        addButton.title = "添加"
+        addButton.bezelStyle = .rounded
+        addButton.target = self
+        addButton.action = #selector(addButtonClicked(_:))
+        view.addSubview(addButton)
+        
+        editButton = NSButton(frame: NSRect(x: 110, y: 20, width: 80, height: 32))
+        editButton.title = "编辑"
+        editButton.bezelStyle = .rounded
+        editButton.target = self
+        editButton.action = #selector(editButtonClicked(_:))
+        view.addSubview(editButton)
+        
+        deleteButton = NSButton(frame: NSRect(x: 200, y: 20, width: 80, height: 32))
+        deleteButton.title = "删除"
+        deleteButton.bezelStyle = .rounded
+        deleteButton.target = self
+        deleteButton.action = #selector(deleteButtonClicked(_:))
+        view.addSubview(deleteButton)
+        
+        copyUserButton = NSButton(frame: NSRect(x: 300, y: 20, width: 120, height: 32))
+        copyUserButton.title = "复制用户名"
+        copyUserButton.bezelStyle = .rounded
+        copyUserButton.target = self
+        copyUserButton.action = #selector(copyUsername(_:))
+        view.addSubview(copyUserButton)
+        
+        copyPassButton = NSButton(frame: NSRect(x: 430, y: 20, width: 120, height: 32))
+        copyPassButton.title = "复制密码"
+        copyPassButton.bezelStyle = .rounded
+        copyPassButton.target = self
+        copyPassButton.action = #selector(copyPassword(_:))
+        view.addSubview(copyPassButton)
+        
+        statusLabel = NSTextField(frame: NSRect(x: 560, y: 25, width: 200, height: 22))
+        statusLabel.stringValue = "已锁定"
+        statusLabel.isEditable = false
+        statusLabel.isBezeled = false
+        statusLabel.backgroundColor = .clear
+        view.addSubview(statusLabel)
+        
+        unlockButton = NSButton(frame: NSRect(x: 660, y: 20, width: 120, height: 32))
+        unlockButton.title = "解锁"
+        unlockButton.bezelStyle = .rounded
+        unlockButton.target = self
+        unlockButton.action = #selector(unlockButtonClicked(_:))
+        view.addSubview(unlockButton)
+        
+        NSLayoutConstraint.activate([
+            scrollView.topAnchor.constraint(equalTo: view.topAnchor, constant: 20),
+            scrollView.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 20),
+            scrollView.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -20),
+            scrollView.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: -70),
+            
+            addButton.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 20),
+            addButton.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: -20),
+            
+            editButton.leadingAnchor.constraint(equalTo: addButton.trailingAnchor, constant: 10),
+            editButton.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: -20),
+            
+            deleteButton.leadingAnchor.constraint(equalTo: editButton.trailingAnchor, constant: 10),
+            deleteButton.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: -20),
+            
+            copyUserButton.leadingAnchor.constraint(equalTo: deleteButton.trailingAnchor, constant: 20),
+            copyUserButton.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: -20),
+            
+            copyPassButton.leadingAnchor.constraint(equalTo: copyUserButton.trailingAnchor, constant: 10),
+            copyPassButton.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: -20),
+            
+            unlockButton.trailingAnchor.constraint(equalTo: view.trailingAnchor, constant: -20),
+            unlockButton.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: -20),
+            
+            statusLabel.centerXAnchor.constraint(equalTo: view.centerXAnchor),
+            statusLabel.bottomAnchor.constraint(equalTo: view.bottomAnchor, constant: -25),
+        ])
         
         updateUIState()
     }
@@ -31,6 +146,8 @@ class ViewController: NSViewController {
         editButton.isEnabled = isUnlocked && tableView.selectedRow >= 0
         deleteButton.isEnabled = isUnlocked && tableView.selectedRow >= 0
         unlockButton.isHidden = isUnlocked
+        copyUserButton.isEnabled = isUnlocked && tableView.selectedRow >= 0
+        copyPassButton.isEnabled = isUnlocked && tableView.selectedRow >= 0
         
         if isUnlocked {
             statusLabel.stringValue = "已解锁 - \(passwords.count) 个密码"
@@ -39,7 +156,7 @@ class ViewController: NSViewController {
         }
     }
     
-    @IBAction func unlockButtonClicked(_ sender: NSButton) {
+    @objc func unlockButtonClicked(_ sender: NSButton) {
         PasswordStore.shared.authenticateUser(reason: "验证以访问您的密码") { [weak self] success, error in
             guard let self = self else { return }
             
@@ -64,17 +181,17 @@ class ViewController: NSViewController {
         }
     }
     
-    @IBAction func addButtonClicked(_ sender: NSButton) {
+    @objc func addButtonClicked(_ sender: NSButton) {
         showPasswordEditor(entry: nil)
     }
     
-    @IBAction func editButtonClicked(_ sender: NSButton) {
+    @objc func editButtonClicked(_ sender: NSButton) {
         guard tableView.selectedRow >= 0, tableView.selectedRow < passwords.count else { return }
         let entry = passwords[tableView.selectedRow]
         showPasswordEditor(entry: entry)
     }
     
-    @IBAction func deleteButtonClicked(_ sender: NSButton) {
+    @objc func deleteButtonClicked(_ sender: NSButton) {
         guard tableView.selectedRow >= 0, tableView.selectedRow < passwords.count else { return }
         let entry = passwords[tableView.selectedRow]
         
@@ -198,7 +315,7 @@ class ViewController: NSViewController {
         alert.runModal()
     }
     
-    @IBAction func copyPassword(_ sender: Any?) {
+    @objc func copyPassword(_ sender: Any?) {
         guard tableView.selectedRow >= 0, tableView.selectedRow < passwords.count else { return }
         let entry = passwords[tableView.selectedRow]
         
@@ -216,7 +333,7 @@ class ViewController: NSViewController {
         }
     }
     
-    @IBAction func copyUsername(_ sender: Any?) {
+    @objc func copyUsername(_ sender: Any?) {
         guard tableView.selectedRow >= 0, tableView.selectedRow < passwords.count else { return }
         let entry = passwords[tableView.selectedRow]
         
@@ -259,20 +376,18 @@ extension ViewController: NSTableViewDelegate, NSTableViewDataSource {
         
         let cellIdentifier = tableColumn?.identifier.rawValue ?? ""
         
+        var text = ""
         switch cellIdentifier {
-        case "TitleColumn":
-            return createLabelCell(with: entry.title)
-        case "UsernameColumn":
-            return createLabelCell(with: entry.username)
-        case "PasswordColumn":
-            let cell = createLabelCell(with: "••••••••")
-            return cell
+        case "title":
+            text = entry.title
+        case "username":
+            text = entry.username
+        case "password":
+            text = "••••••••"
         default:
-            return nil
+            break
         }
-    }
-    
-    private func createLabelCell(with text: String) -> NSTableCellView {
+        
         let cell = NSTableCellView()
         let textField = NSTextField(labelWithString: text)
         textField.translatesAutoresizingMaskIntoConstraints = false
