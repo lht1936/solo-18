@@ -7,24 +7,24 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1A2B3C4D5E6F700000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000001 /* AppDelegate.swift */; };
-		1A2B3C4D5E6F700000000002 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000002 /* ViewController.swift */; };
-		1A2B3C4D5E6F700000000003 /* SecureEnclaveManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000003 /* SecureEnclaveManager.swift */; };
-		1A2B3C4D5E6F700000000004 /* PasswordStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000004 /* PasswordStore.swift */; };
-		1A2B3C4D5E6F700000000005 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000005 /* Main.storyboard */; };
-		1A2B3C4D5E6F700000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000006 /* Assets.xcassets */; };
-		1A2B3C4D5E6F700000000007 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000007 /* Info.plist */; };
+		1A2B3C4D5E6F700000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000011 /* AppDelegate.swift */; };
+		1A2B3C4D5E6F700000000002 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000012 /* ViewController.swift */; };
+		1A2B3C4D5E6F700000000003 /* SecureEnclaveManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000013 /* SecureEnclaveManager.swift */; };
+		1A2B3C4D5E6F700000000004 /* PasswordStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000014 /* PasswordStore.swift */; };
+		1A2B3C4D5E6F700000000005 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000015 /* Main.storyboard */; };
+		1A2B3C4D5E6F700000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000016 /* Assets.xcassets */; };
+		1A2B3C4D5E6F700000000007 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000017 /* Info.plist */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		1A2B3C4D5E6F700000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000002 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000003 /* SecureEnclaveManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureEnclaveManager.swift; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000004 /* PasswordStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordStore.swift; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000005 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000008 /* SecurePasswordManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SecurePasswordManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A2B3C4D5E6F700000000011 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000012 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000013 /* SecureEnclaveManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureEnclaveManager.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000014 /* PasswordStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordStore.swift; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000015 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000016 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000017 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A2B3C4D5E6F700000000018 /* SecurePasswordManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SecurePasswordManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -38,33 +38,33 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		1A2B3C4D5E6F70000000000A /* SecurePasswordManager */ = {
+		1A2B3C4D5E6F700000000020 /* SecurePasswordManager */ = {
 			isa = PBXGroup;
 			children = (
-				1A2B3C4D5E6F700000000001 /* AppDelegate.swift */,
-				1A2B3C4D5E6F700000000002 /* ViewController.swift */,
-				1A2B3C4D5E6F700000000003 /* SecureEnclaveManager.swift */,
-				1A2B3C4D5E6F700000000004 /* PasswordStore.swift */,
-				1A2B3C4D5E6F700000000005 /* Main.storyboard */,
-				1A2B3C4D5E6F700000000006 /* Assets.xcassets */,
-				1A2B3C4D5E6F700000000007 /* Info.plist */,
+				1A2B3C4D5E6F700000000011 /* AppDelegate.swift */,
+				1A2B3C4D5E6F700000000012 /* ViewController.swift */,
+				1A2B3C4D5E6F700000000013 /* SecureEnclaveManager.swift */,
+				1A2B3C4D5E6F700000000014 /* PasswordStore.swift */,
+				1A2B3C4D5E6F700000000015 /* Main.storyboard */,
+				1A2B3C4D5E6F700000000016 /* Assets.xcassets */,
+				1A2B3C4D5E6F700000000017 /* Info.plist */,
 			);
 			path = SecurePasswordManager;
 			sourceTree = "<group>";
 		};
-		1A2B3C4D5E6F70000000000B /* Products */ = {
+		1A2B3C4D5E6F700000000021 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				1A2B3C4D5E6F700000000008 /* SecurePasswordManager.app */,
+				1A2B3C4D5E6F700000000018 /* SecurePasswordManager.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		1A2B3C4D5E6F7FFFFFF /* Project object */ = {
+		1A2B3C4D5E6FFFFFFF /* Project object */ = {
 			isa = PBXGroup;
 			children = (
-				1A2B3C4D5E6F7000000000A /* SecurePasswordManager */,
-				1A2B3C4D5E6F70000000000B /* Products */,
+				1A2B3C4D5E6F700000000020 /* SecurePasswordManager */,
+				1A2B3C4D5E6F700000000021 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
@@ -85,13 +85,13 @@
 			);
 			name = SecurePasswordManager;
 			productName = SecurePasswordManager;
-			productReference = 1A2B3C4D5E6F700000000008 /* SecurePasswordManager.app */;
+			productReference = 1A2B3C4D5E6F700000000018 /* SecurePasswordManager.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		1A2B3C4D5E6F700000000000 /* Project object */ = {
+		1A2B3C4D5E6F00000000000 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
@@ -111,8 +111,8 @@
 				en,
 				Base,
 			);
-			mainGroup = 1A2B3C4D5E6F7FFFFFF /* Project object */;
-			productRefGroup = 1A2B3C4D5E6F70000000000B /* Products */;
+			mainGroup = 1A2B3C4D5E6FFFFFFF /* Project object */;
+			productRefGroup = 1A2B3C4D5E6F700000000021 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -128,7 +128,6 @@
 			files = (
 				1A2B3C4D5E6F700000000005 /* Main.storyboard in Resources */,
 				1A2B3C4D5E6F700000000006 /* Assets.xcassets in Resources */,
-				1A2B3C4D5E6F700000000007 /* Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -329,5 +328,5 @@
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 1A2B3C4D5E6F700000000000 /* Project object */;
+	rootObject = 1A2B3C4D5E6F00000000000 /* Project object */;
 }
