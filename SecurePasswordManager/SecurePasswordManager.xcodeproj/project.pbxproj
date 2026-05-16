@@ -7,28 +7,27 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1A2B3C4D5E6F700000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000011 /* AppDelegate.swift */; };
-		1A2B3C4D5E6F700000000002 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000012 /* ViewController.swift */; };
-		1A2B3C4D5E6F700000000003 /* SecureEnclaveManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000013 /* SecureEnclaveManager.swift */; };
-		1A2B3C4D5E6F700000000004 /* PasswordStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000014 /* PasswordStore.swift */; };
-		1A2B3C4D5E6F700000000005 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000015 /* Main.storyboard */; };
-		1A2B3C4D5E6F700000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000016 /* Assets.xcassets */; };
-		1A2B3C4D5E6F700000000007 /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1A2B3C4D5E6F700000000017 /* Info.plist */; };
+		9102D58B2B7C3A4E00A1B2C0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9102D58A2B7C3A4E00A1B2C0 /* AppDelegate.swift */; };
+		9102D58D2B7C3A4E00A1B2C0 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9102D58C2B7C3A4E00A1B2C0 /* ViewController.swift */; };
+		9102D58F2B7C3A4E00A1B2C0 /* SecureEnclaveManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9102D58E2B7C3A4E00A1B2C0 /* SecureEnclaveManager.swift */; };
+		9102D5912B7C3A4E00A1B2C0 /* PasswordStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9102D5902B7C3A4E00A1B2C0 /* PasswordStore.swift */; };
+		9102D5932B7C3A4E00A1B2C0 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9102D5922B7C3A4E00A1B2C0 /* Main.storyboard */; };
+		9102D5952B7C3A4E00A1B2C0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9102D5942B7C3A4E00A1B2C0 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		1A2B3C4D5E6F700000000011 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000012 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000013 /* SecureEnclaveManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureEnclaveManager.swift; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000014 /* PasswordStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordStore.swift; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000015 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000016 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000017 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		1A2B3C4D5E6F700000000018 /* SecurePasswordManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SecurePasswordManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9102D5872B7C3A4E00A1B2C0 /* SecurePasswordManager.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SecurePasswordManager.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9102D58A2B7C3A4E00A1B2C0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		9102D58C2B7C3A4E00A1B2C0 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		9102D58E2B7C3A4E00A1B2C0 /* SecureEnclaveManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecureEnclaveManager.swift; sourceTree = "<group>"; };
+		9102D5902B7C3A4E00A1B2C0 /* PasswordStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordStore.swift; sourceTree = "<group>"; };
+		9102D5922B7C3A4E00A1B2C0 /* Main.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = Main.storyboard; sourceTree = "<group>"; };
+		9102D5942B7C3A4E00A1B2C0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9102D5972B7C3A4E00A1B2C0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		1A2B3C4D5E6F700000000009 /* Frameworks */ = {
+		9102D5842B7C3A4E00A1B2C0 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -38,46 +37,46 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		1A2B3C4D5E6F700000000020 /* SecurePasswordManager */ = {
+		9102D57E2B7C3A4E00A1B2C0 = {
 			isa = PBXGroup;
 			children = (
-				1A2B3C4D5E6F700000000011 /* AppDelegate.swift */,
-				1A2B3C4D5E6F700000000012 /* ViewController.swift */,
-				1A2B3C4D5E6F700000000013 /* SecureEnclaveManager.swift */,
-				1A2B3C4D5E6F700000000014 /* PasswordStore.swift */,
-				1A2B3C4D5E6F700000000015 /* Main.storyboard */,
-				1A2B3C4D5E6F700000000016 /* Assets.xcassets */,
-				1A2B3C4D5E6F700000000017 /* Info.plist */,
+				9102D5892B7C3A4E00A1B2C0 /* SecurePasswordManager */,
+				9102D5882B7C3A4E00A1B2C0 /* Products */,
 			);
-			path = SecurePasswordManager;
 			sourceTree = "<group>";
 		};
-		1A2B3C4D5E6F700000000021 /* Products */ = {
+		9102D5882B7C3A4E00A1B2C0 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				1A2B3C4D5E6F700000000018 /* SecurePasswordManager.app */,
+				9102D5872B7C3A4E00A1B2C0 /* SecurePasswordManager.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		1A2B3C4D5E6FFFFFFF /* Project object */ = {
+		9102D5892B7C3A4E00A1B2C0 /* SecurePasswordManager */ = {
 			isa = PBXGroup;
 			children = (
-				1A2B3C4D5E6F700000000020 /* SecurePasswordManager */,
-				1A2B3C4D5E6F700000000021 /* Products */,
+				9102D58A2B7C3A4E00A1B2C0 /* AppDelegate.swift */,
+				9102D58C2B7C3A4E00A1B2C0 /* ViewController.swift */,
+				9102D58E2B7C3A4E00A1B2C0 /* SecureEnclaveManager.swift */,
+				9102D5902B7C3A4E00A1B2C0 /* PasswordStore.swift */,
+				9102D5922B7C3A4E00A1B2C0 /* Main.storyboard */,
+				9102D5942B7C3A4E00A1B2C0 /* Assets.xcassets */,
+				9102D5972B7C3A4E00A1B2C0 /* Info.plist */,
 			);
+			path = SecurePasswordManager;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		1A2B3C4D5E6F70000000000C /* SecurePasswordManager */ = {
+		9102D5862B7C3A4E00A1B2C0 /* SecurePasswordManager */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 1A2B3C4D5E6F70000000000D /* Build configuration list for PBXNativeTarget "SecurePasswordManager" */;
+			buildConfigurationList = 9102D59A2B7C3A4E00A1B2C0 /* Build configuration list for PBXNativeTarget "SecurePasswordManager" */;
 			buildPhases = (
-				1A2B3C4D5E6F70000000000E /* Sources */,
-				1A2B3C4D5E6F700000000009 /* Frameworks */,
-				1A2B3C4D5E6F70000000000F /* Resources */,
+				9102D5832B7C3A4E00A1B2C0 /* Sources */,
+				9102D5842B7C3A4E00A1B2C0 /* Frameworks */,
+				9102D5852B7C3A4E00A1B2C0 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -85,25 +84,25 @@
 			);
 			name = SecurePasswordManager;
 			productName = SecurePasswordManager;
-			productReference = 1A2B3C4D5E6F700000000018 /* SecurePasswordManager.app */;
+			productReference = 9102D5872B7C3A4E00A1B2C0 /* SecurePasswordManager.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		1A2B3C4D5E6F00000000000 /* Project object */ = {
+		9102D57F2B7C3A4E00A1B2C0 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1600;
-				LastUpgradeCheck = 1600;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					1A2B3C4D5E6F70000000000C = {
-						CreatedOnToolsVersion = 16.0;
+					9102D5862B7C3A4E00A1B2C0 = {
+						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
-			buildConfigurationList = 1A2B3C4D5E6F700000000010 /* Build configuration list for PBXProject "SecurePasswordManager" */;
+			buildConfigurationList = 9102D5982B7C3A4E00A1B2C0 /* Build configuration list for PBXProject "SecurePasswordManager" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -111,44 +110,44 @@
 				en,
 				Base,
 			);
-			mainGroup = 1A2B3C4D5E6FFFFFFF /* Project object */;
-			productRefGroup = 1A2B3C4D5E6F700000000021 /* Products */;
+			mainGroup = 9102D57E2B7C3A4E00A1B2C0;
+			productRefGroup = 9102D5882B7C3A4E00A1B2C0 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				1A2B3C4D5E6F70000000000C /* SecurePasswordManager */,
+				9102D5862B7C3A4E00A1B2C0 /* SecurePasswordManager */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		1A2B3C4D5E6F70000000000F /* Resources */ = {
+		9102D5852B7C3A4E00A1B2C0 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1A2B3C4D5E6F700000000005 /* Main.storyboard in Resources */,
-				1A2B3C4D5E6F700000000006 /* Assets.xcassets in Resources */,
+				9102D5932B7C3A4E00A1B2C0 /* Main.storyboard in Resources */,
+				9102D5952B7C3A4E00A1B2C0 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		1A2B3C4D5E6F70000000000E /* Sources */ = {
+		9102D5832B7C3A4E00A1B2C0 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1A2B3C4D5E6F700000000001 /* AppDelegate.swift in Sources */,
-				1A2B3C4D5E6F700000000002 /* ViewController.swift in Sources */,
-				1A2B3C4D5E6F700000000003 /* SecureEnclaveManager.swift in Sources */,
-				1A2B3C4D5E6F700000000004 /* PasswordStore.swift in Sources */,
+				9102D58B2B7C3A4E00A1B2C0 /* AppDelegate.swift in Sources */,
+				9102D58D2B7C3A4E00A1B2C0 /* ViewController.swift in Sources */,
+				9102D58F2B7C3A4E00A1B2C0 /* SecureEnclaveManager.swift in Sources */,
+				9102D5912B7C3A4E00A1B2C0 /* PasswordStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		1A2B3C4D5E6F700000000011 /* Debug */ = {
+		9102D59B2B7C3A4E00A1B2C0 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -184,7 +183,6 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -211,7 +209,7 @@
 			};
 			name = Debug;
 		};
-		1A2B3C4D5E6F700000000012 /* Release */ = {
+		9102D59C2B7C3A4E00A1B2C0 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -247,7 +245,6 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -267,7 +264,7 @@
 			};
 			name = Release;
 		};
-		1A2B3C4D5E6F700000000013 /* Debug */ = {
+		9102D59D2B7C3A4E00A1B2C0 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				COMBINE_HIDPI_IMAGES = YES;
@@ -286,7 +283,7 @@
 			};
 			name = Debug;
 		};
-		1A2B3C4D5E6F700000000014 /* Release */ = {
+		9102D59E2B7C3A4E00A1B2C0 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				COMBINE_HIDPI_IMAGES = YES;
@@ -308,25 +305,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1A2B3C4D5E6F70000000000D /* Build configuration list for PBXNativeTarget "SecurePasswordManager" */ = {
+		9102D5982B7C3A4E00A1B2C0 /* Build configuration list for PBXProject "SecurePasswordManager" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				1A2B3C4D5E6F700000000013 /* Debug */,
-				1A2B3C4D5E6F700000000014 /* Release */,
+				9102D59B2B7C3A4E00A1B2C0 /* Debug */,
+				9102D59C2B7C3A4E00A1B2C0 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		1A2B3C4D5E6F700000000010 /* Build configuration list for PBXProject "SecurePasswordManager" */ = {
+		9102D59A2B7C3A4E00A1B2C0 /* Build configuration list for PBXNativeTarget "SecurePasswordManager" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				1A2B3C4D5E6F700000000011 /* Debug */,
-				1A2B3C4D5E6F700000000012 /* Release */,
+				9102D59D2B7C3A4E00A1B2C0 /* Debug */,
+				9102D59E2B7C3A4E00A1B2C0 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 1A2B3C4D5E6F00000000000 /* Project object */;
+	rootObject = 9102D57F2B7C3A4E00A1B2C0 /* Project object */;
 }
